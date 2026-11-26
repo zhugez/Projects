@@ -1,6 +1,6 @@
 # Zhugez — Engineering Portfolio
 
-Systems I build and maintain. Table sorted by latest default-branch commit, newest first.
+Systems I build and maintain. Repository entries sorted by latest default-branch commit, newest first.
 
 Last reviewed: November 26, 2026.
 
@@ -19,10 +19,9 @@ Last reviewed: November 26, 2026.
 
 ---
 
-**[TrustSee](https://trustsee.com/)** — Developer security platform for repository scanning, agent workflows, website and email checks, red teaming and continuous monitoring.
-
 | Project | Status | What it is | Stack | Link |
 |---|---|---|---|---|
+| **TrustSee** | Active | Developer security platform for repository scanning, agent workflows, website and email checks, red teaming and continuous monitoring | agent-browser, Firecracker, RabbitMQ, RustFS | [live](https://trustsee.com/) |
 | **Stella** | Active | Illustrated IELTS vocabulary app: 7,298 words, multilingual cards, native UK/US audio, FSRS scheduling and a WebGL star map | React 19, TypeScript, WebGL2, Cloudflare Workers | [live](https://stella.lyngocvu.tech/) · [repo](https://github.com/zhugez/Stella) |
 | **Pi Pulse** | Active | Pi Coding Agent extensions: loop guard, mutation and CRAP gates, code diagnostics, model pools, persistent goals and advisor reviews | TypeScript | [repo](https://github.com/zhugez/Pi-pulse) |
 | **Pi Capsule** | Active | Exports and restores `~/.pi/agent` across machines, including extensions, skills and companion CLIs. Secrets stay local | Bash, PowerShell, JavaScript | [live](https://capsule.lyngocvu.tech/) · [repo](https://github.com/zhugez/Pi-capsule) |
